@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Profile - URL Manager</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body class="bg-gray-100 font-sans">
+
+<!-- Navigation Bar -->
+<nav class="bg-blue-600 text-white p-4">
+    <div class="container mx-auto flex justify-between items-center">
+        <h1 class="text-2xl font-bold">URL Manager</h1>
+        <div>
+            <a href="/index.html" class="px-4 hover:underline">Home</a>
+            <a href="/register.html" class="px-4 hover:underline">Register</a>
+            <a href="/login.html" class="px-4 hover:underline">Login</a>
+            <a href="/urls.html" class="px-4 hover:underline">URLs</a>
+            <a href="/profile.html" class="px-4 hover:underline">Profile</a>
+            <button id="logoutBtn" class="px-4 hover:underline hidden">Logout</button>
+        </div>
+    </div>
+</nav>
+
+<!-- Profile Section -->
+<div class="container mx-auto p-6">
+    <h2 class="text-3xl font-bold mb-6">Profile</h2>
+
+    <div class="bg-white p-6 rounded-lg shadow-md max-w-md">
+        <!-- Profile Info -->
+        <div id="profileDetails" class="space-y-4"></div>
+
+        <!-- Message display -->
+        <p id="profileMessage" class="hidden mt-4 text-sm"></p>
+
+        <!-- Edit Form Container (injected dynamically by JS) -->
+        <div id="editProfileFormContainer" class="mt-4"></div>
+
+        <!-- Buttons -->
+        <div class="flex gap-4 mt-4">
+            <button id="editProfileBtn" class="bg-yellow-500 text-white p-2 rounded hover:bg-yellow-600">Edit Profile</button>
+            <button id="deleteAccountBtn" class="bg-red-600 text-white p-2 rounded hover:bg-red-700">Delete Account</button>
+        </div>
+    </div>
+</div>
+
+<script src="/js/app.js"></script>
+</body>
+</html>
